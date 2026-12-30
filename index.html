@@ -77,4 +77,5 @@ function localAnswer(raw){
 }
 $('.chat-hints [data-prompt]').forEach(b=>b.addEventListener('click',()=>{chatInput.value=b.dataset.prompt;chatInput.focus()}));
 chatForm.addEventListener('submit',e=>{e.preventDefault();const question=chatInput.value.trim();if(!question)return;addChat(question,'user');chatInput.value='';chatSend.disabled=true;setTimeout(()=>{addChat(localAnswer(question),'bot');chatSend.disabled=false;chatInput.focus()},120);});
-\n</script></body></html>
+
+</script></body></html>
